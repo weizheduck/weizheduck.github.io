@@ -22,7 +22,7 @@ latest_posts:
 I am a PhD student at Duke University and a member of the
 [Robot Dexterity Lab (DexLab)](https://robotdexteritylab.com/), advised by
 [Prof. Xianyi Cheng](https://xianyicheng.github.io/).
-Before joining Duke, I worked as a master student in [Prof. Matei Ciocarlie](https://roam.me.columbia.edu/)’s [Robotic Manipulation and Mobility (ROAM) Lab](https://roam.me.columbia.edu/) at Columbia University.
+Before joining Duke, I worked as a master student in [Prof. Matei Ciocarlie](https://roam.me.columbia.edu/people/matei-ciocarlie)’s [Robotic Manipulation and Mobility (ROAM) Lab](https://roam.me.columbia.edu/) at Columbia University.
 
 My research focuses on **robotic manipulation and mechanical intelligence**, with an emphasis on how mechanical design and physical interactions can enable dexterous, robust, and adaptable robotic systems. I am particularly interested in integrating hardware design, model-based methods, contact mechanics, and robot learning to expand robots' manipulation capabilities in complex, unstructured environments.
 
